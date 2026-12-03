@@ -1,0 +1,9 @@
+{
+  "name": "INDUSTRIAL JP POCKET MACHINE",
+  "short_name": "Industrial Pocket",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#111111",
+  "theme_color": "#111111"
+}
