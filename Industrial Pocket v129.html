@@ -171,19 +171,19 @@ canvas#scope{display:block;width:100%;flex:1;min-height:0;background:#111;border
 @media (max-width: 500px) {
   body{display:block;height:auto;min-height:100vh;overflow:auto;background:#202020}
   .phone{width:100%;height:auto;min-height:100vh;min-height:100dvh;border-radius:0;box-shadow:none;transform:none!important;overflow:visible}
-  .device{height:auto;min-height:100vh;min-height:100dvh;padding:max(10px,env(safe-area-inset-top)) max(4px,env(safe-area-inset-right)) 0 max(4px,env(safe-area-inset-left));gap:4px}
+  .device{height:auto;min-height:100vh;min-height:100dvh;padding:max(10px,env(safe-area-inset-top)) 8px 10px 8px;gap:6px}
   .statusbar{display:none}
   .screen{min-height:180px}
   /* Fit the whole layout in the visible height: the sound buttons shrink when the screen is short */
   html,body{overflow:hidden}
   .phone{height:100dvh;min-height:0}
-  .device{--pad:min(calc((100vw - 8px - 12px) / 4), calc((100dvh - 300px) / 5));height:100%;min-height:0}
+  .device{--pad:min(calc((100vw - 16px - 18px) / 4), calc((100dvh - 310px) / 5));height:100%;min-height:0}
   .kface{display:flex}
   .knobcol label{display:none}
   .device{align-items:center}
-  .screen,.swrow,.pads,.transport{width:calc(4 * var(--pad) + 12px)}
+  .screen,.swrow,.pads,.transport{width:calc(4 * var(--pad) + 18px)}
   .screen{padding-bottom:4px}
-  .pads,.transport{grid-template-columns:repeat(4,var(--pad));gap:4px;justify-content:start}
+  .pads,.transport{grid-template-columns:repeat(4,var(--pad));gap:6px;justify-content:start}
   .swrow{max-width:none}
 }
 </style>
